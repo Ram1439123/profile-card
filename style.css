@@ -56,3 +56,15 @@
                 list-style: none;
                 padding: 0;
              }
+
+             #greet {
+                display: block;
+                margin: 16px auto;
+                background-color: #1a73e8;
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 8px;
+                font-size: 16px;
+                cursor: pointer;
+             }
