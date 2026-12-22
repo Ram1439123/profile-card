@@ -3,6 +3,10 @@ let message = document.getElementById("message");
 let clicks = 0;
 
 button.addEventListener("click", function () {
-    clicks = clicks + 100;
-    message.textContent = "boom " + clicks + "times";
+    clicks = clicks + 1;
+if (clicks ==5){
+    message.textContent = "5 clicks! Avengers doomsday.";
+} else {
+    message.textContent = "You clicked" + clicks + "times"
+}
 });
